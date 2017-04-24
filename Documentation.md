@@ -1,4 +1,3 @@
-# Documentation
 ## HoogleyBoogley Network
 ### Version 0.3.6
 ___
