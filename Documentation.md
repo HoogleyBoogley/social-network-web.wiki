@@ -1,5 +1,6 @@
 ## HoogleyBoogley Network
 ### Version 0.3.6
+![Release Banner](https://drive.google.com/file/d/0B8xWba0-2MhtdjZKWER6V3pYcXM/view?usp=sharing)
 ___
 Welcome to the HoogleyBoogley Journal Documentation! Here you can explore the code and see how it works.
 ___
